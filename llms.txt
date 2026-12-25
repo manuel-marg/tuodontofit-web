@@ -1,0 +1,41 @@
+# TuOdontoFit
+
+> Clínica dental en Chacaíto, Caracas (Venezuela). Atención previa cita de lunes a domingo de 8:00 a.m. a 8:00 p.m., incluyendo urgencias dentales.
+
+## Datos de la clínica
+
+- **Nombre:** TuOdontoFit
+- **Sitio web:** https://tuodonto.fit/
+- **Dirección:** Chacaíto, Av. Principal del Bosque, Edificio Pichincha, Piso 1, Caracas 1050, Distrito Capital, Venezuela
+- **Coordenadas:** 10.4919362, -66.8683371
+- **Google Maps:** https://www.google.com/maps/place/TuOdontoFit/@10.4919362,-66.8683371,17z/data=!3m1!4b1!4m6!3m5!1s0x8c2a593a98c77e23:0x89f374e4dc647410!8m2!3d10.4919362!4d-66.8683371!16s%2Fg%2F11zyj3ny_r
+- **Horario de atención:** Lunes a Domingo, de 8:00 a.m. a 8:00 p.m. (atención previa cita)
+- **WhatsApp / Teléfono:** +58 414-0289658 (https://wa.me/584140289658)
+- **Correo electrónico:** tuodontofit@gmail.com
+- **Instagram:** https://www.instagram.com/tuodontofit
+- **Facebook:** https://www.facebook.com/people/Tuodontofit/61593373400162/
+
+## Servicios que SÍ ofrecemos
+
+- Odontología general y limpieza dental
+- Endodoncia (tratamiento de conducto)
+- Prótesis dentales fijas o removibles
+- Carillas dentales
+- Blanqueamiento y aclaramiento dental
+- Cirugía y extracción dental
+- Urgencias dentales
+
+## Servicios y métodos de pago NO disponibles actualmente
+
+- Ortodoncia: no se ofrece actualmente.
+- Cashea: no disponible actualmente.
+
+## Métodos de pago aceptados
+
+- Efectivo
+- Pago Móvil
+- Binance
+
+## Páginas principales
+
+- [Inicio, servicios y contacto](https://tuodonto.fit/)
